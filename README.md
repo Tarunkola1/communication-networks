@@ -91,3 +91,7 @@ Solution: A Layer 3 switch allows seamless communication by performing routing b
 
 
 Takeaway: Layer 3 switches combine switching and routing in a single device, making Inter-VLAN communication fast, scalable, and easy to manage.
+
+## output : 
+<img width="1847" height="825" alt="cn" src="https://github.com/user-attachments/assets/e11e2a5b-5a9b-4891-a577-6160c9411530" />
+
